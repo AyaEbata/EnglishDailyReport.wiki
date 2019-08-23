@@ -1,1 +1,1 @@
-Welcome to the EnglishDailyReport wiki!
+- [[環境構築]]
